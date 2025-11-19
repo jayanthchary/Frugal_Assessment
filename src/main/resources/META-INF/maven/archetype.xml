@@ -1,0 +1,9 @@
+<archetype>
+  <id>GuntojuJayanthChary_parulUniversity_2203031240466</id>
+  <sources>
+    <source>src/main/java/App.java</source>
+  </sources>
+  <testSources>
+    <source>src/test/java/AppTest.java</source>
+  </testSources>
+</archetype>
